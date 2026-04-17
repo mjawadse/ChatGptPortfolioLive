@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ali Khan — Portfolio</title>
+    <meta
+      name="description"
+      content="Professional portfolio website with smooth animations, project showcase, and contact section."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orbs" aria-hidden="true">
+      <span class="orb orb-1"></span>
+      <span class="orb orb-2"></span>
+      <span class="orb orb-3"></span>
+    </div>
+
+    <header class="header container">
+      <a class="logo" href="#home">AK</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+    </header>
+
+    <main id="home" class="container">
+      <section class="hero section reveal">
+        <p class="tag">Available for freelance & remote roles</p>
+        <h1>
+          I design and build
+          <span class="gradient-text">high-performing digital experiences</span>
+        </h1>
+        <p class="subtitle">
+          Hi, I’m <strong>Ali Khan</strong> — a full-stack developer focused on creating clean, scalable,
+          and conversion-driven web products.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Work</a>
+          <a class="btn btn-ghost" href="#contact">Hire Me</a>
+        </div>
+        <div class="hero-stats">
+          <article>
+            <h3>30+</h3>
+            <p>Projects shipped</p>
+          </article>
+          <article>
+            <h3>4+ Years</h3>
+            <p>Development experience</p>
+          </article>
+          <article>
+            <h3>99%</h3>
+            <p>Client satisfaction</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about section reveal">
+        <h2>About Me</h2>
+        <p>
+          I help startups and businesses transform ideas into polished products. My process blends product
+          strategy, modern UI systems, and robust engineering so your website not only looks impressive but
+          performs exceptionally.
+        </p>
+      </section>
+
+      <section id="projects" class="section reveal">
+        <div class="section-head">
+          <h2>Featured Projects</h2>
+          <p>Selected work that solved real business problems.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card tilt-card">
+            <div class="project-top">
+              <span class="project-tag">SaaS Dashboard</span>
+              <span>2026</span>
+            </div>
+            <h3>RevenuePulse Analytics</h3>
+            <p>Built a fast analytics dashboard with role-based access and real-time KPI monitoring.</p>
+            <ul>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>PostgreSQL</li>
+            </ul>
+          </article>
+          <article class="project-card tilt-card">
+            <div class="project-top">
+              <span class="project-tag">E-commerce</span>
+              <span>2025</span>
+            </div>
+            <h3>LuxeCart Storefront</h3>
+            <p>Designed and developed a premium storefront with a 42% increase in conversion rate.</p>
+            <ul>
+              <li>Next.js</li>
+              <li>Stripe</li>
+              <li>Tailwind</li>
+            </ul>
+          </article>
+          <article class="project-card tilt-card">
+            <div class="project-top">
+              <span class="project-tag">Portfolio System</span>
+              <span>2024</span>
+            </div>
+            <h3>Creator Identity Kit</h3>
+            <p>Crafted reusable personal-brand websites with CMS integration and smooth animations.</p>
+            <ul>
+              <li>Astro</li>
+              <li>Sanity</li>
+              <li>GSAP</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section reveal">
+        <div class="section-head">
+          <h2>Skills & Tools</h2>
+          <p>Technologies I use to deliver production-ready products.</p>
+        </div>
+        <div class="skills-wrap">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span>
+          <span>React</span><span>Next.js</span><span>Node.js</span><span>Express</span>
+          <span>MongoDB</span><span>PostgreSQL</span><span>Figma</span><span>GitHub Actions</span>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section reveal">
+        <h2>Let’s Build Something Great</h2>
+        <p>Tell me about your idea and I’ll help you ship it quickly and professionally.</p>
+        <a class="btn btn-primary" href="mailto:ali.khan.dev@email.com">ali.khan.dev@email.com</a>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <p>© <span id="year"></span> Ali Khan. Built with passion and coffee ☕</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
